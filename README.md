@@ -8,7 +8,7 @@ Recent work on the Hadwiger–Nelson problem has produced periodic tilings in wh
 
 The viewer compares seven tilings. Red marks regions filled by a seventh color. White marks gaps left uncolored.
 
-**[Open the interactive viewer](https://numbersandcode.github.io/Hadwiger-Nelson-tiling-viewer/Beta_TilingViewer_v1.16.html)** · [Mathematical guide](Beta_TilingViewer_v1.16.md)
+**[Open the interactive viewer](https://numbersandcode.github.io/Hadwiger-Nelson-tiling-viewer/TilingViewer_v1.16.html)** · [Mathematical guide](TilingViewer_v1.16.md)
 
 <p align="center">
   <img src="sparse-seventh.png" width="49%" alt="A magnified view of Sparse Seventh, with a narrow red sliver between curved tile edges.">
